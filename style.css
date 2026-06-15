@@ -4,10 +4,25 @@
     box-sizing: border-box;
 }
 body{
-    background-color: #00f;
+    background-color: #00f8;
+    min-height: 100vh;
 }
-main{
+div{
     background-color: #fff;
-    width: 300px;
-    box-shadow: inset 3px 5px 3px -1px #000;
+    font: normal 1em Arial;
+    width: 500px;
+    box-shadow: inset 2px 2px 6px -1px #0009, inset -2px -2px 6px -1px #0009;
+    border-radius: 15px;
+    filter: drop-shadow(5px 5px 5px rgba(0, 0, 0, 0.3));
+    margin: auto;
+}
+h1, h2, footer{
+    text-align: center;
+}
+p{
+    text-indent: 50px;
+    margin: 25px;
+}
+footer{
+    font-variant: small-caps;
 }
